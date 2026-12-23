@@ -1,0 +1,1410 @@
+/* ==========================================================
+   CENTRE MÉDICAL LA MISÉRICORDE PK15
+   ANC & MCH PAGE — CORRECTED PAGE STYLESHEET
+   Matches the HTML classes in anc-mch.html.
+   Keeps the existing main navbar, footer, Bootstrap and global buttons intact.
+========================================================== */
+
+/* 1. PAGE VARIABLES */
+:root {
+    --anc-primary: #087E8B;
+    --anc-primary-dark: #075866;
+    --anc-blue: #1565C0;
+    --anc-orange: #F28C28;
+    --anc-dark: #183344;
+    --anc-text: #586B78;
+    --anc-light: #F3F9FA;
+    --anc-white: #FFFFFF;
+    --anc-border: #E2ECEF;
+    --anc-shadow: 0 12px 35px rgba(20, 55, 70, .09);
+    --anc-radius: 16px;
+}
+
+/* 2. GENERAL PAGE STYLING — page scoped to avoid affecting other pages */
+.anc-mch-page {
+    font-family: 'Roboto', sans-serif;
+    color: var(--anc-text);
+    background: #fff;
+    line-height: 1.7;
+}
+
+.anc-mch-page main {
+    overflow: hidden;
+}
+
+.anc-mch-page section {
+    position: relative;
+}
+
+.anc-mch-page img {
+    display: block;
+    max-width: 100%;
+}
+
+.anc-mch-page h1,
+.anc-mch-page h2,
+.anc-mch-page h3,
+.anc-mch-page h4 {
+    color: var(--anc-dark);
+    line-height: 1.3;
+}
+
+.anc-mch-page p {
+    color: var(--anc-text);
+}
+
+.anc-mch-page .row {
+    align-items: stretch;
+}
+
+.anc-mch-page .form-control {
+    font-family: inherit;
+}
+
+/* Shared section heading used throughout this page */
+.anc-section-heading {
+    max-width: 760px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.anc-section-label {
+    display: inline-block;
+    margin-bottom: 13px;
+    color: var(--anc-orange);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    line-height: 1.5;
+}
+
+.anc-section-heading h2,
+.anc-section-content h2,
+.mch-content h2 {
+    margin: 0 0 18px;
+    color: var(--anc-dark);
+    font-size: clamp(28px, 3.2vw, 38px);
+    font-weight: 900;
+    line-height: 1.28;
+}
+
+.anc-section-heading h2 span,
+.anc-section-content h2 span,
+.mch-content h2 span {
+    color: var(--anc-primary);
+}
+
+.anc-section-heading p {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* 3. HERO */
+.anc-hero {
+    padding: 85px 0;
+    overflow: hidden;
+    background: linear-gradient(135deg, #F0FAFA 0%, #FFFFFF 68%);
+}
+
+.anc-hero-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(circle at 85% 10%, rgba(8, 126, 139, .08), transparent 35%);
+}
+
+.anc-hero .row {
+    position: relative;
+    z-index: 1;
+}
+
+.anc-hero-content {
+    padding: 15px 20px 15px 0;
+}
+
+.anc-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 22px;
+    padding: 9px 16px;
+    border-radius: 30px;
+    background: #DDF5F2;
+    color: var(--anc-primary-dark);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .4px;
+}
+
+.anc-eyebrow i {
+    font-size: 16px;
+}
+
+.anc-hero h1 {
+    margin: 0 0 22px;
+    color: var(--anc-dark);
+    font-size: clamp(36px, 4.6vw, 57px);
+    font-weight: 900;
+    line-height: 1.13;
+}
+
+.anc-hero h1 span {
+    color: var(--anc-primary);
+}
+
+.anc-hero-content>p {
+    max-width: 560px;
+    margin-bottom: 28px;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.anc-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-bottom: 25px;
+}
+
+/* Uses the site's existing Bootstrap/global button styles; only spacing is set here. */
+.anc-hero-actions .btn {
+    margin: 0;
+}
+
+.anc-hero-points {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+}
+
+.anc-hero-points span {
+    color: var(--anc-dark);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.anc-hero-points i {
+    margin-right: 5px;
+    color: var(--anc-primary);
+}
+
+.anc-hero-image {
+    position: relative;
+    padding: 15px 15px 25px 0;
+    margin: 8px 0 12px;
+}
+
+.anc-hero-image::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 120px;
+    height: 120px;
+    border-top: 6px solid var(--anc-orange);
+    border-right: 6px solid var(--anc-orange);
+    border-radius: 0 15px 0 0;
+}
+
+.anc-hero-image>img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 18px;
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-hero-image-card {
+    position: absolute;
+    z-index: 2;
+    bottom: 0;
+    left: -15px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    max-width: 290px;
+    padding: 17px 20px;
+    background: #fff;
+    border-radius: 13px;
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-hero-image-card>i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 45px;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: #E0F5F2;
+    color: var(--anc-primary);
+    font-size: 21px;
+}
+
+.anc-hero-image-card strong {
+    display: block;
+    color: var(--anc-dark);
+    font-size: 14px;
+}
+
+.anc-hero-image-card span {
+    display: block;
+    margin-top: 3px;
+    color: var(--anc-text);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* 4. INTRODUCTION */
+.anc-intro-section {
+    padding: 85px 0;
+    background: #fff;
+}
+
+.anc-intro-image {
+    position: relative;
+    padding: 0 20px 20px 0;
+}
+
+.anc-intro-image>img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: var(--anc-radius);
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-image-caption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 300px;
+    padding: 15px 18px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-image-caption>i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    background: #E0F5F2;
+    color: var(--anc-primary);
+    font-size: 20px;
+}
+
+.anc-image-caption strong {
+    display: block;
+    color: var(--anc-dark);
+    font-size: 14px;
+}
+
+.anc-image-caption span {
+    display: block;
+    margin-top: 3px;
+    font-size: 12px;
+}
+
+.anc-section-content {
+    padding: 15px 0 15px 22px;
+}
+
+.anc-section-content p {
+    margin-bottom: 16px;
+    line-height: 1.9;
+}
+
+.anc-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+    color: var(--anc-primary);
+    font-weight: 800;
+    text-decoration: none;
+    transition: color .25s ease, gap .25s ease;
+}
+
+.anc-text-link:hover {
+    color: var(--anc-orange);
+    gap: 14px;
+    text-decoration: none;
+}
+
+/* 5. ANC SERVICES */
+.anc-services-section {
+    padding: 85px 0;
+    background: var(--anc-light);
+}
+
+.anc-service-card {
+    height: calc(100% - 25px);
+    padding: 30px 25px;
+    margin-bottom: 25px;
+    background: #fff;
+    border: 1px solid var(--anc-border);
+    border-radius: var(--anc-radius);
+    box-shadow: 0 5px 20px rgba(20, 55, 70, .04);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.anc-service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 22px;
+    border-radius: 16px;
+    background: #E0F5F2;
+    color: var(--anc-primary);
+    font-size: 27px;
+}
+
+.anc-service-card:nth-of-type(even) .anc-service-icon {
+    background: #FFF0DF;
+    color: var(--anc-orange);
+}
+
+.anc-service-card h4 {
+    margin-bottom: 13px;
+    color: var(--anc-dark);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.anc-service-card p {
+    margin-bottom: 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* 6. MATERNAL / CHILD HEALTH */
+.mch-section {
+    padding: 85px 0;
+    background: #fff;
+}
+
+.mch-content {
+    padding: 10px 25px 10px 0;
+}
+
+.mch-content>p {
+    line-height: 1.85;
+}
+
+.mch-list {
+    margin: 25px 0;
+}
+
+.mch-list-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.mch-list-item>i {
+    flex: 0 0 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin-top: 2px;
+    border-radius: 12px;
+    background: #E0F5F2;
+    color: var(--anc-primary);
+    font-size: 18px;
+}
+
+.mch-list-item h4 {
+    margin: 0 0 5px;
+    color: var(--anc-dark);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.mch-list-item p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.mch-image {
+    position: relative;
+    padding: 15px 0 15px 15px;
+}
+
+.mch-image>img {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: var(--anc-radius);
+    box-shadow: var(--anc-shadow);
+}
+
+.mch-image-badge {
+    position: absolute;
+    right: -5px;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 300px;
+    padding: 15px 18px;
+    background: #fff;
+    color: var(--anc-dark);
+    border-radius: 12px;
+    box-shadow: var(--anc-shadow);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.mch-image-badge i {
+    color: var(--anc-orange);
+    font-size: 23px;
+}
+
+/* 7. MATERNITY SUPPORT */
+.anc-maternity-section {
+    padding: 85px 0;
+    background: var(--anc-light);
+}
+
+.anc-maternity-image img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: var(--anc-radius);
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-maternity-content {
+    padding-left: 25px;
+}
+
+.anc-maternity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--anc-border);
+}
+
+.anc-maternity-item:first-child {
+    padding-top: 0;
+}
+
+.anc-maternity-item:last-child {
+    border-bottom: 0;
+}
+
+.maternity-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: #DDF5F2;
+    color: var(--anc-primary-dark);
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.anc-maternity-item h4 {
+    margin: 0 0 8px;
+    color: var(--anc-dark);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.anc-maternity-item p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* 8. COMMITMENT / WHY US */
+.anc-commitment-section {
+    padding: 85px 0;
+    background: #fff;
+}
+
+.anc-commitment-card {
+    height: calc(100% - 25px);
+    margin-bottom: 25px;
+    padding: 30px 22px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid var(--anc-border);
+    border-radius: var(--anc-radius);
+    box-shadow: 0 5px 20px rgba(20, 55, 70, .04);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.anc-commitment-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-commitment-card>i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    margin: 0 auto 20px;
+    border-radius: 17px;
+    background: #E0F5F2;
+    color: var(--anc-primary);
+    font-size: 25px;
+}
+
+.anc-commitment-card:nth-of-type(even)>i {
+    background: #FFF0DF;
+    color: var(--anc-orange);
+}
+
+.anc-commitment-card h4 {
+    margin-bottom: 12px;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.anc-commitment-card p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* 9. TEAM */
+.anc-team-section {
+    padding: 85px 0;
+    background: var(--anc-light);
+}
+
+.anc-team-card {
+    height: calc(100% - 25px);
+    overflow: hidden;
+    margin-bottom: 25px;
+    background: #fff;
+    border: 1px solid var(--anc-border);
+    border-radius: var(--anc-radius);
+    box-shadow: var(--anc-shadow);
+    transition: transform .3s ease;
+}
+
+.anc-team-card:hover {
+    transform: translateY(-6px);
+}
+
+.anc-team-photo {
+    overflow: hidden;
+    background: #EAF3F5;
+}
+
+.anc-team-photo img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform .45s ease;
+}
+
+.anc-team-card:hover .anc-team-photo img {
+    transform: scale(1.04);
+}
+
+.anc-team-info {
+    padding: 24px 22px;
+}
+
+.anc-team-info>span {
+    display: inline-block;
+    margin-bottom: 9px;
+    color: var(--anc-primary);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.anc-team-info h4 {
+    margin: 0 0 10px;
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.anc-team-info p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.anc-team-note {
+    margin: 10px 0 0;
+    text-align: center;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* 10. APPOINTMENT */
+.anc-appointment-section {
+    padding: 85px 0;
+    background: #fff;
+}
+
+.anc-appointment-info {
+    height: 100%;
+    padding: 35px 30px;
+    color: #fff;
+    background: linear-gradient(145deg, var(--anc-primary-dark), var(--anc-primary));
+    border-radius: var(--anc-radius);
+}
+
+.anc-appointment-info h3 {
+    margin: 0 0 18px;
+    color: #fff;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.anc-appointment-info>p {
+    color: rgba(255, 255, 255, .88);
+    line-height: 1.8;
+}
+
+.anc-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .17);
+}
+
+.anc-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 40px;
+    width: 40px;
+    height: 40px;
+    border-radius: 11px;
+    background: rgba(255, 255, 255, .15);
+    color: #fff;
+    font-size: 17px;
+}
+
+.anc-contact-item span {
+    display: block;
+    color: rgba(255, 255, 255, .75);
+    font-size: 12px;
+}
+
+.anc-contact-item a {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.anc-contact-item a:hover {
+    color: #FFD39C;
+}
+
+.anc-appointment-image {
+    margin-top: 25px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.anc-appointment-image img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.anc-appointment-form-card {
+    padding: 35px;
+    background: #fff;
+    border: 1px solid var(--anc-border);
+    border-radius: var(--anc-radius);
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-appointment-form-card h3 {
+    margin: 0 0 10px;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.anc-appointment-form-card>p {
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.anc-appointment-form-card .form-group {
+    margin-bottom: 20px;
+}
+
+.anc-appointment-form-card label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--anc-dark);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.anc-appointment-form-card .form-control {
+    min-height: 49px;
+    padding: 11px 14px;
+    color: var(--anc-dark);
+    border: 1px solid #DCE7EB;
+    border-radius: 9px;
+    box-shadow: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.anc-appointment-form-card textarea.form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.anc-appointment-form-card .form-control:focus {
+    border-color: var(--anc-primary);
+    box-shadow: 0 0 0 3px rgba(8, 126, 139, .12);
+}
+
+.anc-appointment-form-card .form-text {
+    display: block;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+/* Leave button appearance to the global stylesheet; ensure good alignment only. */
+.anc-appointment-form-card button[type="submit"] {
+    margin-top: 5px;
+}
+
+/* 11. FAQ */
+.anc-faq-section {
+    padding: 85px 0;
+    background: #F3F9FA;
+}
+
+.anc-faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.anc-faq-item {
+    overflow: hidden;
+    margin-bottom: 14px;
+    background: #fff;
+    border: 1px solid var(--anc-border);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(20, 55, 70, .04);
+}
+
+.anc-faq-item>button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 19px 22px;
+    background: #fff;
+    border: 0;
+    text-align: left;
+    color: var(--anc-dark);
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.anc-faq-item>button:hover {
+    background: #F8FCFC;
+}
+
+.anc-faq-item>button:focus-visible {
+    outline: 2px solid var(--anc-primary);
+    outline-offset: -3px;
+}
+
+.anc-faq-number {
+    flex: 0 0 auto;
+    color: var(--anc-orange);
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.anc-faq-question {
+    flex: 1;
+    color: var(--anc-dark);
+}
+
+.anc-faq-item>button>i {
+    flex: 0 0 auto;
+    color: var(--anc-primary);
+    font-size: 16px;
+}
+
+.anc-faq-answer {
+    padding: 0 55px 22px;
+    color: var(--anc-text);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.anc-faq-contact {
+    max-width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin: 30px auto 0;
+    padding: 25px 28px;
+    background: #fff;
+    border-radius: 13px;
+    box-shadow: var(--anc-shadow);
+}
+
+.anc-faq-contact h4 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    font-weight: 900;
+}
+
+.anc-faq-contact p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.anc-faq-contact a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    flex-shrink: 0;
+    padding: 12px 18px;
+    background: #E7F6F1;
+    color: #087E5B;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: background .25s ease, color .25s ease;
+}
+
+.anc-faq-contact a:hover {
+    background: #087E5B;
+    color: #fff;
+}
+
+/* 12. FINAL CTA */
+.anc-final-cta {
+    padding: 65px 0;
+    background: linear-gradient(120deg, #075866, #087E8B);
+}
+
+.anc-final-cta h2 {
+    margin: 0 0 12px;
+    color: #fff;
+    font-size: 31px;
+    font-weight: 900;
+}
+
+.anc-final-cta p {
+    margin: 0;
+    color: rgba(255, 255, 255, .9);
+    line-height: 1.8;
+}
+
+.anc-final-cta .btn {
+    margin-top: 8px;
+}
+
+/* 13. TABLET / SMALL LAPTOP */
+@media (max-width: 991px) {
+
+    .anc-hero,
+    .anc-intro-section,
+    .anc-services-section,
+    .mch-section,
+    .anc-maternity-section,
+    .anc-commitment-section,
+    .anc-team-section,
+    .anc-appointment-section,
+    .anc-faq-section {
+        padding: 65px 0;
+    }
+
+    .anc-hero-content {
+        padding: 10px 0 30px;
+    }
+
+    .anc-hero-image>img {
+        height: 390px;
+    }
+
+    .anc-section-content {
+        padding: 25px 0 0;
+    }
+
+    .mch-content {
+        padding: 0 0 25px;
+    }
+
+    .mch-image {
+        padding: 10px 0;
+    }
+
+    .anc-maternity-content {
+        padding: 25px 0 0;
+    }
+
+    .anc-appointment-info {
+        margin-bottom: 25px;
+    }
+
+    .anc-final-cta {
+        padding: 55px 0;
+    }
+}
+
+/* 14. MOBILE */
+@media (max-width: 767px) {
+
+    .anc-hero,
+    .anc-intro-section,
+    .anc-services-section,
+    .mch-section,
+    .anc-maternity-section,
+    .anc-commitment-section,
+    .anc-team-section,
+    .anc-appointment-section,
+    .anc-faq-section {
+        padding: 50px 0;
+    }
+
+    .anc-section-heading {
+        margin-bottom: 32px;
+    }
+
+    .anc-section-heading h2,
+    .anc-section-content h2,
+    .mch-content h2 {
+        font-size: 28px;
+    }
+
+    .anc-hero h1 {
+        font-size: 36px;
+    }
+
+    .anc-hero-content>p {
+        font-size: 14px;
+    }
+
+    .anc-hero-image {
+        margin-top: 15px;
+        padding: 10px 10px 20px 0;
+    }
+
+    .anc-hero-image>img {
+        height: 340px;
+    }
+
+    .anc-hero-image-card {
+        left: 0;
+        max-width: 260px;
+        padding: 13px 15px;
+    }
+
+    .anc-intro-image>img {
+        height: 320px;
+    }
+
+    .anc-image-caption {
+        left: 0;
+        max-width: 260px;
+        padding: 12px 14px;
+    }
+
+    .mch-image>img {
+        height: 350px;
+    }
+
+    .anc-maternity-image img {
+        height: 340px;
+    }
+
+    .anc-appointment-form-card {
+        padding: 25px 20px;
+    }
+
+    .anc-faq-item>button {
+        gap: 10px;
+        padding: 16px 14px;
+        font-size: 13px;
+    }
+
+    .anc-faq-answer {
+        padding: 0 18px 20px 43px;
+        font-size: 13px;
+    }
+
+    .anc-faq-contact {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 22px;
+    }
+
+    .anc-final-cta h2 {
+        font-size: 25px;
+    }
+
+    .anc-final-cta .text-lg-right {
+        text-align: left !important;
+        margin-top: 22px;
+    }
+}
+
+/* 15. SMALL MOBILE */
+@media (max-width: 480px) {
+    .anc-hero h1 {
+        font-size: 31px;
+    }
+
+    .anc-hero-image>img {
+        height: 280px;
+    }
+
+    .anc-hero-points {
+        gap: 8px 12px;
+    }
+
+    .anc-intro-image>img,
+    .mch-image>img,
+    .anc-maternity-image img {
+        height: 270px;
+    }
+
+    .anc-service-card,
+    .anc-commitment-card {
+        padding: 24px 20px;
+    }
+
+    .anc-team-photo img {
+        height: 250px;
+    }
+
+    .anc-appointment-form-card {
+        padding: 22px 16px;
+    }
+
+    .anc-faq-item>button {
+        font-size: 12px;
+    }
+
+    .anc-faq-number {
+        font-size: 11px;
+    }
+
+    .anc-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .anc-hero-actions .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* 16. ACCESSIBILITY / REDUCED MOTION */
+.anc-mch-page a:focus-visible,
+.anc-mch-page button:focus-visible,
+.anc-mch-page input:focus-visible,
+.anc-mch-page select:focus-visible,
+.anc-mch-page textarea:focus-visible {
+    outline-color: var(--anc-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .anc-mch-page *,
+    .anc-mch-page *::before,
+    .anc-mch-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* =========================================
+   NAVBAR OVER HERO SECTION
+========================================= */
+
+.anc-mch-page .header_section {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+    box-shadow: none;
+}
+
+/* Navbar links visible over hero */
+.anc-mch-page .header_section .nav-link {
+    color: #ffffff !important;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.anc-mch-page .header_section .nav-link:hover {
+    color: #ff9800 !important;
+}
+
+/* Hero extends behind navbar */
+.anc-mch-page .anc-hero {
+    position: relative;
+    width: 100%;
+    min-height: 750px;
+    padding-top: 150px;
+    padding-bottom: 100px;
+    margin-top: 0;
+    overflow: hidden;
+}
+
+/* Hero background overlay */
+.anc-mch-page .anc-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+}
+
+/* Hero content stays above overlay */
+.anc-mch-page .anc-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Mobile navbar */
+@media (max-width: 991px) {
+    .anc-mch-page .header_section {
+        position: absolute;
+        background: transparent;
+    }
+
+    .anc-mch-page .navbar-collapse {
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    .anc-mch-page .header_section .nav-link {
+        color: #102a43 !important;
+    }
+
+    .anc-mch-page .anc-hero {
+        min-height: auto;
+        padding-top: 130px;
+        padding-bottom: 70px;
+    }
+}
+/* =========================================
+   HERO DARK GRADIENT FOR WHITE NAVBAR
+   ========================================= */
+
+.anc-mch-page .anc-hero {
+    position: relative;
+    overflow: hidden;
+    background-color: #102a43;
+}
+
+/* Dark gradient overlay */
+.anc-mch-page .anc-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background: linear-gradient(135deg,
+            rgba(7, 27, 53, 0.90) 0%,
+            rgba(16, 42, 67, 0.78) 35%,
+            rgba(16, 42, 67, 0.45) 65%,
+            rgba(16, 42, 67, 0.10) 100%);
+}
+
+/* Hero text above overlay */
+.anc-mch-page .anc-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* Hero image above background */
+.anc-mch-page .anc-hero-image {
+    position: relative;
+    z-index: 2;
+}
+
+/* Keep hero behind navbar */
+.anc-mch-page .header_section {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+}
+
+/* White navbar links */
+.anc-mch-page .header_section .nav-link {
+    color: #ffffff !important;
+}
+
+/* Mobile adjustment */
+@media (max-width: 991px) {
+    .anc-mch-page .anc-hero-overlay {
+        background: linear-gradient(180deg,
+                rgba(7, 27, 53, 0.92) 0%,
+                rgba(16, 42, 67, 0.75) 45%,
+                rgba(16, 42, 67, 0.30) 100%);
+    }
+}
+/* =========================================
+   PREMIUM ANC HERO CONTENT
+========================================= */
+
+.anc-mch-page .anc-hero-content {
+    position: relative;
+    z-index: 3;
+}
+
+/* Small heading */
+.anc-mch-page .anc-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #05de60 !important;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 22px;
+}
+
+.anc-mch-page .anc-eyebrow i {
+    color: #05de60 !important;
+    font-size: 21px;
+}
+
+/* Main heading */
+.anc-mch-page .anc-hero-content h1 {
+    color: #FFFFFF !important;
+    font-size: clamp(38px, 4.2vw, 58px);
+    font-weight: 900;
+    line-height: 1.18;
+    margin-bottom: 24px;
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.35);
+}
+
+/* Gold highlighted heading */
+.anc-mch-page .anc-hero-content h1 span {
+    display: inline;
+    color: #FFD166 !important;
+}
+
+/* Description */
+.anc-mch-page .anc-hero-content>p {
+    color: #F4F8FF !important;
+    font-size: 17px;
+    line-height: 1.9;
+    font-weight: 500;
+    max-width: 620px;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Hero points */
+.anc-mch-page .anc-hero-points {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px 25px;
+    margin-top: 28px;
+}
+
+.anc-mch-page .anc-hero-points span {
+    color: #FFFFFF !important;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.anc-mch-page .anc-hero-points i {
+    color: #FFD166 !important;
+    margin-right: 7px;
+    font-size: 16px;
+}
+
+/* Image card */
+.anc-mch-page .anc-hero-image-card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 14px;
+    padding: 18px 22px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.anc-mch-page .anc-hero-image-card i {
+    color: #E6A52E !important;
+}
+
+.anc-mch-page .anc-hero-image-card strong {
+    color: #102A43;
+}
+
+.anc-mch-page .anc-hero-image-card span {
+    color: #526579;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .anc-mch-page .anc-hero-content h1 {
+        font-size: 37px;
+    }
+
+    .anc-mch-page .anc-hero-content>p {
+        font-size: 15px;
+    }
+
+    .anc-mch-page .anc-hero-points {
+        gap: 12px;
+        flex-direction: column;
+    }
+}

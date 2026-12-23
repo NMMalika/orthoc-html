@@ -1,0 +1,1243 @@
+
+/* =========================================================
+   CENTRE MÉDICAL LA MISÉRICORDE PK15
+   SPECIALITES MEDICALES PAGE
+   File: css/specialites.css
+
+   All styles are scoped to .specialites-page
+   Existing global navbar, footer and buttons are preserved.
+========================================================= */
+
+
+/* =========================================================
+   01. PAGE VARIABLES
+========================================================= */
+
+.specialites-page {
+    --sp-navy: #062f55;
+    --sp-blue: #07527c;
+    --sp-teal: #159b9b;
+    --sp-green: #178066;
+    --sp-orange: #f39c12;
+    --sp-dark: #183b45;
+    --sp-text: #63747a;
+    --sp-light: #f4f9fa;
+    --sp-white: #ffffff;
+}
+
+
+/* =========================================================
+   02. NAVBAR - HERO OVERLAY
+========================================================= */
+
+.specialites-page .header_section {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.specialites-page .header_section .container,
+.specialites-page .header_section .container-fluid,
+.specialites-page .header_section .custom_nav-container,
+.specialites-page .header_section .navbar {
+    background: transparent !important;
+}
+
+
+/* =========================================================
+   03. HERO SECTION
+========================================================= */
+
+.specialites-page .specialites-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 680px;
+    padding: 160px 0 100px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 85% 20%,
+            rgba(21, 155, 155, 0.20),
+            transparent 30%),
+        linear-gradient(115deg,
+            rgba(6, 47, 85, 0.92) 0%,
+            rgba(7, 82, 124, 0.82) 58%,
+            rgba(18, 140, 155, 0.65) 100%),
+        url("../images/specialist.png") center center / cover no-repeat;
+
+    color: #fff;
+}
+
+.specialites-page .specialites-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+}
+
+.specialites-page .specialites-eyebrow {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-bottom: 24px;
+    border-radius: 40px;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.20);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.specialites-page .specialites-eyebrow i {
+    margin-right: 8px;
+    color: #5bffb7;
+}
+
+.specialites-page .specialites-hero h1 {
+    font-size: 54px;
+    font-weight: 900;
+    line-height: 1.17;
+    margin-bottom: 24px;
+    color: #fff;
+}
+
+.specialites-page .specialites-hero h1 span {
+    display: block;
+    color: #5bffb7;
+}
+
+.specialites-page .specialites-hero p {
+    max-width: 680px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.92);
+    margin-bottom: 32px;
+}
+
+.specialites-page .specialites-hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.specialites-page .specialites-btn,
+.specialites-page .specialites-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 26px;
+    border-radius: 7px;
+    font-weight: 800;
+    text-decoration: none !important;
+    transition: all .3s ease;
+}
+
+.specialites-page .specialites-btn {
+    background: var(--sp-green);
+    color: #fff !important;
+}
+
+.specialites-page .specialites-btn:hover {
+    background: var(--sp-orange);
+    color: #fff !important;
+    transform: translateY(-3px);
+}
+
+.specialites-page .specialites-btn-outline {
+    background: transparent;
+    color: #fff !important;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+.specialites-page .specialites-btn-outline:hover {
+    background: #fff;
+    color: var(--sp-navy) !important;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   04. SECTION HEADINGS
+========================================================= */
+
+.specialites-page .specialites-heading {
+    max-width: 800px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.specialites-page .specialites-heading>span {
+    display: inline-block;
+    color: var(--sp-green);
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.specialites-page .specialites-heading h2 {
+    color: var(--sp-dark);
+    font-size: 35px;
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.specialites-page .specialites-heading p {
+    color: var(--sp-text);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   05. INTRODUCTION
+========================================================= */
+
+.specialites-page .specialites-intro {
+    padding: 75px 0 30px;
+    background: #fff;
+}
+
+
+/* =========================================================
+   06. SPECIALTIES SECTION
+========================================================= */
+
+.specialites-page .specialites-section {
+    padding: 70px 0 85px;
+    background: var(--sp-light);
+}
+
+
+/* =========================================================
+   07. SPECIALTY CARDS
+========================================================= */
+
+.specialites-page .specialite-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 25px);
+    padding: 30px 25px;
+    margin-bottom: 25px;
+    background: #fff;
+    border: 1px solid #e7eff1;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(6, 47, 85, 0.06);
+    transition: all .35s ease;
+}
+
+.specialites-page .specialite-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(21, 155, 155, 0.4);
+    box-shadow: 0 15px 35px rgba(6, 47, 85, 0.12);
+}
+
+.specialites-page .specialite-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    background: #e5f5ef;
+    color: var(--sp-green);
+    font-size: 27px;
+    transition: all .3s ease;
+}
+
+.specialites-page .specialite-card:hover .specialite-icon {
+    background: var(--sp-green);
+    color: #fff;
+}
+
+.specialites-page .specialite-status {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 6px;
+    padding: 7px 11px;
+    margin-bottom: 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.specialites-page .specialite-status.available {
+    background: #e6f6ed;
+    color: #17804e;
+}
+
+.specialites-page .specialite-status.coming-soon {
+    background: #fff4df;
+    color: #a66a00;
+}
+
+.specialites-page .specialite-card h3 {
+    color: var(--sp-dark);
+    font-size: 21px;
+    font-weight: 900;
+    line-height: 1.35;
+    margin-bottom: 13px;
+}
+
+.specialites-page .specialite-card>p {
+    color: var(--sp-text);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   08. SPECIALIST SCHEDULE
+========================================================= */
+
+.specialites-page .specialite-schedule {
+    padding: 17px;
+    margin-top: auto;
+    margin-bottom: 20px;
+    background: #f5fafb;
+    border-radius: 10px;
+    border-left: 3px solid var(--sp-teal);
+}
+
+.specialites-page .specialite-schedule h4 {
+    color: var(--sp-navy);
+    font-size: 14px;
+    font-weight: 900;
+    margin-bottom: 13px;
+}
+
+.specialites-page .specialite-schedule h4 i {
+    color: var(--sp-teal);
+    margin-right: 7px;
+}
+
+.specialites-page .specialite-schedule ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.specialites-page .specialite-schedule li {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 0;
+    border-bottom: 1px solid #e5edef;
+    color: #617178;
+    font-size: 12px;
+}
+
+.specialites-page .specialite-schedule li:last-child {
+    border-bottom: none;
+}
+
+.specialites-page .specialite-schedule li strong {
+    color: var(--sp-dark);
+    font-weight: 800;
+    text-align: right;
+}
+
+.specialites-page .specialite-schedule small {
+    display: block;
+    margin-top: 10px;
+    color: #89979c;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   09. SPECIALTY BOOKING BUTTON
+========================================================= */
+
+.specialites-page .specialite-book-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 14px 17px;
+    border: none;
+    border-radius: 7px;
+    background: var(--sp-green);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.specialites-page .specialite-book-btn:hover {
+    background: var(--sp-orange);
+    transform: translateY(-2px);
+}
+
+.specialites-page .specialite-book-btn i {
+    transition: transform .3s ease;
+}
+
+.specialites-page .specialite-book-btn:hover i {
+    transform: translateX(4px);
+}
+
+
+/* =========================================================
+   10. COMING SOON CARDS
+========================================================= */
+
+.specialites-page .coming-soon-card {
+    background: #fcfdfd;
+}
+
+.specialites-page .coming-soon-card .specialite-icon {
+    background: #edf1f3;
+    color: #7c9097;
+}
+
+.specialites-page .coming-soon-message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px;
+    margin-top: auto;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    background: #fff5e5;
+    color: #93620e;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.specialites-page .coming-soon-message i {
+    font-size: 20px;
+}
+
+.specialites-page .specialite-book-btn.disabled-btn {
+    background: #dce3e5;
+    color: #7c8a8e;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================================================
+   11. MEDICAL TEAM SECTION
+========================================================= */
+
+.specialites-page .equipe-section {
+    padding: 85px 0;
+    background: #fff;
+}
+
+
+/* =========================================================
+   12. SPECIALIST PROFILE CARDS
+========================================================= */
+
+.specialites-page .specialist-card {
+    height: calc(100% - 30px);
+    margin-bottom: 30px;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 14px;
+    border: 1px solid #e8eff1;
+    box-shadow: 0 5px 25px rgba(6, 47, 85, 0.07);
+    transition: all .35s ease;
+}
+
+.specialites-page .specialist-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(6, 47, 85, 0.14);
+}
+
+.specialites-page .specialist-image {
+    position: relative;
+    width: 100%;
+    height: 290px;
+    overflow: hidden;
+    background: #eaf2f4;
+}
+
+.specialites-page .specialist-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform .5s ease;
+}
+
+.specialites-page .specialist-card:hover .specialist-image img {
+    transform: scale(1.05);
+}
+
+.specialites-page .specialist-info {
+    padding: 25px 22px;
+    text-align: center;
+}
+
+.specialites-page .specialist-info>span {
+    display: block;
+    color: var(--sp-green);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.specialites-page .specialist-info h3 {
+    color: var(--sp-dark);
+    font-size: 19px;
+    font-weight: 900;
+    margin-bottom: 7px;
+}
+
+.specialites-page .specialist-info p {
+    color: var(--sp-text);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.specialites-page .specialist-book-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 19px;
+    border: none;
+    border-radius: 6px;
+    background: var(--sp-navy);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.specialites-page .specialist-book-btn:hover {
+    background: var(--sp-teal);
+    color: #fff;
+}
+
+
+/* =========================================================
+   13. BOOKING MODAL OVERLAY
+========================================================= */
+
+.specialites-page .booking-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(3, 26, 43, 0.78);
+    opacity: 0;
+    visibility: hidden;
+    transition: all .3s ease;
+}
+
+.specialites-page .booking-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* =========================================================
+   14. BOOKING MODAL
+========================================================= */
+
+.specialites-page .booking-modal {
+    position: relative;
+    width: 100%;
+    max-width: 540px;
+    max-height: 90vh;
+    padding: 35px;
+    overflow-y: auto;
+    border-radius: 17px;
+    background: #fff;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+    transform: translateY(25px);
+    transition: transform .3s ease;
+}
+
+.specialites-page .booking-overlay.active .booking-modal {
+    transform: translateY(0);
+}
+
+.specialites-page .booking-close {
+    position: absolute;
+    top: 16px;
+    right: 17px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: #f0f4f5;
+    color: #53666c;
+    font-size: 17px;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.specialites-page .booking-close:hover {
+    background: #ffe5e5;
+    color: #d63e3e;
+}
+
+
+/* =========================================================
+   15. BOOKING MODAL HEADING
+========================================================= */
+
+.specialites-page .booking-modal-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.specialites-page .booking-modal-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #e5f5ef;
+    color: var(--sp-green);
+    font-size: 24px;
+}
+
+.specialites-page .booking-modal-heading>span {
+    display: block;
+    color: var(--sp-green);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.3px;
+    margin-bottom: 8px;
+}
+
+.specialites-page .booking-modal-heading h2 {
+    color: var(--sp-dark);
+    font-size: 25px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.specialites-page .booking-modal-heading p {
+    color: var(--sp-text);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   16. BOOKING FORM
+========================================================= */
+
+.specialites-page #specialistBookingForm .form-group {
+    margin-bottom: 17px;
+}
+
+.specialites-page #specialistBookingForm label {
+    display: block;
+    color: var(--sp-dark);
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.specialites-page #specialistBookingForm input,
+.specialites-page #specialistBookingForm select,
+.specialites-page #specialistBookingForm textarea {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 13px;
+    border: 1px solid #dce6e9;
+    border-radius: 7px;
+    outline: none;
+    background: #f9fbfc;
+    color: #344b52;
+    font-family: inherit;
+    font-size: 13px;
+    transition: all .3s ease;
+}
+
+.specialites-page #specialistBookingForm textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.specialites-page #specialistBookingForm input:focus,
+.specialites-page #specialistBookingForm select:focus,
+.specialites-page #specialistBookingForm textarea:focus {
+    border-color: var(--sp-teal);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(21, 155, 155, .10);
+}
+
+.specialites-page #specialistBookingForm input[readonly] {
+    background: #eef7f7;
+    color: var(--sp-blue);
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   17. BOOKING NOTICE
+========================================================= */
+
+.specialites-page .booking-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px;
+    margin-bottom: 20px;
+    border-radius: 7px;
+    background: #eef7fb;
+    color: #496d7e;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.specialites-page .booking-notice i {
+    color: var(--sp-blue);
+    font-size: 16px;
+    margin-top: 2px;
+}
+
+
+/* =========================================================
+   18. SUBMIT BOOKING BUTTON
+========================================================= */
+
+.specialites-page .booking-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #178066;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.specialites-page .booking-submit:hover {
+    background: #0e654f;
+    transform: translateY(-2px);
+}
+
+.specialites-page .booking-submit i {
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   19. FINAL CALL TO ACTION
+========================================================= */
+
+.specialites-page .specialites-final-cta {
+    position: relative;
+    padding: 75px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 90% 10%,
+            rgba(21, 155, 155, .25),
+            transparent 30%),
+        linear-gradient(115deg,
+            #062f55,
+            #07527c 60%,
+            #128c9b);
+    color: #fff;
+    text-align: center;
+}
+
+.specialites-page .specialites-final-cta h2 {
+    color: #fff;
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.specialites-page .specialites-final-cta p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: rgba(255, 255, 255, .9);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.specialites-page .specialites-btn-white {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 27px;
+    border-radius: 7px;
+    background: #fff;
+    color: var(--sp-green) !important;
+    font-weight: 900;
+    text-decoration: none !important;
+    transition: all .3s ease;
+}
+
+.specialites-page .specialites-btn-white:hover {
+    background: var(--sp-orange);
+    color: #fff !important;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================================
+   20. TABLET RESPONSIVENESS
+========================================================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    .specialites-page .specialites-hero {
+        min-height: 630px;
+        padding: 150px 0 85px;
+        background-position: center center;
+    }
+
+    .specialites-page .specialites-hero h1 {
+        font-size: 45px;
+    }
+
+    .specialites-page .specialite-card {
+        padding: 25px 20px;
+    }
+
+    .specialites-page .specialist-image {
+        height: 260px;
+    }
+
+}
+
+
+/* =========================================================
+   21. MOBILE RESPONSIVENESS
+========================================================= */
+
+@media (max-width: 767px) {
+
+    .specialites-page .specialites-hero {
+        min-height: 650px;
+        padding: 140px 0 75px;
+        background-position: 60% center;
+    }
+
+    .specialites-page .specialites-hero h1 {
+        font-size: 37px;
+    }
+
+    .specialites-page .specialites-hero p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .specialites-page .specialites-hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .specialites-page .specialites-btn,
+    .specialites-page .specialites-btn-outline {
+        width: 100%;
+    }
+
+    .specialites-page .specialites-heading {
+        margin-bottom: 35px;
+    }
+
+    .specialites-page .specialites-heading h2 {
+        font-size: 28px;
+    }
+
+    .specialites-page .specialites-intro {
+        padding: 55px 0 20px;
+    }
+
+    .specialites-page .specialites-section,
+    .specialites-page .equipe-section {
+        padding: 60px 0;
+    }
+
+    .specialites-page .specialite-card {
+        padding: 27px 22px;
+    }
+
+    .specialites-page .specialist-image {
+        height: 300px;
+    }
+
+    .specialites-page .specialites-final-cta {
+        padding: 60px 20px;
+    }
+
+    .specialites-page .specialites-final-cta h2 {
+        font-size: 27px;
+    }
+
+    .specialites-page .booking-modal {
+        padding: 28px 20px;
+    }
+
+    .specialites-page .booking-modal-heading h2 {
+        font-size: 22px;
+    }
+
+}
+
+
+/* =========================================================
+   22. SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .specialites-page .specialites-hero {
+        min-height: 600px;
+        padding: 130px 0 65px;
+    }
+
+    .specialites-page .specialites-hero h1 {
+        font-size: 32px;
+    }
+
+    .specialites-page .specialites-eyebrow {
+        font-size: 12px;
+    }
+
+    .specialites-page .specialites-heading h2 {
+        font-size: 25px;
+    }
+
+    .specialites-page .specialite-card h3 {
+        font-size: 19px;
+    }
+
+    .specialites-page .specialist-image {
+        height: 260px;
+    }
+
+    .specialites-page .booking-overlay {
+        padding: 10px;
+    }
+
+    .specialites-page .booking-modal {
+        max-height: 94vh;
+        padding: 25px 17px;
+    }
+
+}
+
+
+/* =========================================================
+   23. ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .specialites-page *,
+    .specialites-page *::before,
+    .specialites-page *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+/* =========================================
+   SPECIALTIES - IMAGE CARD DESIGN
+========================================= */
+
+.specialites-page .specialites-section {
+    padding: 85px 0;
+    background: #f5fafc;
+}
+
+.specialites-page .specialite-card {
+    height: calc(100% - 30px);
+    margin-bottom: 30px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(5, 43, 67, 0.08);
+    transition: all .35s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.specialites-page .specialite-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(5, 43, 67, 0.14);
+}
+
+/* Image */
+
+.specialites-page .specialite-image {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    background: #eaf2f5;
+}
+
+.specialites-page .specialite-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s ease;
+}
+
+.specialites-page .specialite-card:hover .specialite-image img {
+    transform: scale(1.06);
+}
+
+/* Coming soon image label */
+
+.specialites-page .coming-image-label {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    padding: 8px 14px;
+    border-radius: 30px;
+    background: #f39c12;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+/* Card body */
+
+.specialites-page .specialite-card-body {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.specialites-page .specialite-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    width: fit-content;
+    padding: 7px 12px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.specialites-page .specialite-status.available {
+    background: #e7f6ef;
+    color: #178066;
+}
+
+.specialites-page .specialite-status.coming-soon {
+    background: #fff3df;
+    color: #c47a0b;
+}
+
+.specialites-page .specialite-card h3 {
+    color: #183b45;
+    font-size: 22px;
+    font-weight: 900;
+    line-height: 1.35;
+    margin-bottom: 13px;
+}
+
+.specialites-page .specialite-card-body>p {
+    color: #66777d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Availability */
+
+.specialites-page .specialite-schedule {
+    background: #f5fafc;
+    border-left: 3px solid #178066;
+    border-radius: 7px;
+    padding: 15px;
+    margin-top: auto;
+    margin-bottom: 20px;
+}
+
+.specialites-page .specialite-schedule h4 {
+    color: #183b45;
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.specialites-page .specialite-schedule h4 i {
+    color: #178066;
+    margin-right: 7px;
+}
+
+.specialites-page .specialite-schedule ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px;
+}
+
+.specialites-page .specialite-schedule li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #65777d;
+    font-size: 13px;
+    padding: 5px 0;
+    border-bottom: 1px solid #e5edef;
+}
+
+.specialites-page .specialite-schedule li strong {
+    color: #183b45;
+    text-align: right;
+}
+
+.specialites-page .specialite-schedule small {
+    display: block;
+    color: #718087;
+    line-height: 1.6;
+    font-size: 12px;
+}
+
+/* Booking button */
+
+.specialites-page .specialite-book-btn {
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    padding: 14px 17px;
+    background: #178066;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all .3s ease;
+    text-align: center;
+}
+
+.specialites-page .specialite-book-btn i {
+    margin-left: 8px;
+}
+
+.specialites-page .specialite-book-btn:hover {
+    background: #f39c12;
+    transform: translateY(-2px);
+}
+
+/* Coming soon */
+
+.specialites-page .coming-soon-card {
+    border: 1px solid #f1e4cc;
+}
+
+.specialites-page .coming-soon-message {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    margin-top: auto;
+    margin-bottom: 20px;
+    border-radius: 7px;
+    background: #fff8ec;
+    color: #a56b12;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.specialites-page .coming-soon-message i {
+    font-size: 18px;
+}
+
+.specialites-page .disabled-btn,
+.specialites-page .disabled-btn:hover {
+    background: #aab6bb;
+    color: #fff;
+    cursor: not-allowed;
+    transform: none;
+    opacity: .8;
+}
+
+/* Heading */
+
+.specialites-page .specialites-heading {
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto 45px;
+}
+
+.specialites-page .specialites-heading span {
+    color: #178066;
+    font-size: 13px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.specialites-page .specialites-heading h2 {
+    color: #183b45;
+    font-size: 35px;
+    font-weight: 900;
+    margin: 13px 0;
+}
+
+.specialites-page .specialites-heading p {
+    color: #718087;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .specialites-page .specialites-section {
+        padding: 60px 0;
+    }
+
+    .specialites-page .specialites-heading h2 {
+        font-size: 27px;
+    }
+
+    .specialites-page .specialite-image {
+        height: 210px;
+    }
+
+    .specialites-page .specialite-card-body {
+        padding: 21px;
+    }
+
+    .specialites-page .specialite-card h3 {
+        font-size: 20px;
+    }
+}
+

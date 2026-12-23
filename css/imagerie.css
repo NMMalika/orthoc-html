@@ -1,0 +1,1366 @@
+
+/* =========================================================
+   CENTRE MÉDICAL LA MISÉRICORDE PK15
+   IMAGERIE MÉDICALE & ÉCHOGRAPHIE
+   Page-specific stylesheet: css/imagerie.css
+
+   IMPORTANT:
+   - Navbar untouched
+   - Footer untouched
+   - Existing shared buttons untouched
+   - All styles scoped to .imagerie-page
+========================================================= */
+
+.imagerie-page {
+    --im-primary: #073b67;
+    --im-secondary: #087e8b;
+    --im-accent: #18a6a6;
+    --im-dark: #142b3b;
+    --im-text: #5f6f7c;
+    --im-light: #f4f9fb;
+    --im-white: #ffffff;
+    --im-border: #e4edf1;
+    --im-shadow: 0 12px 35px rgba(7, 59, 103, 0.09);
+    font-family: 'Roboto', sans-serif;
+    color: var(--im-dark);
+    overflow-x: hidden;
+}
+
+.imagerie-page * {
+    box-sizing: border-box;
+}
+
+.imagerie-page img {
+    max-width: 100%;
+}
+
+.imagerie-page a {
+    text-decoration: none;
+}
+
+.imagerie-page p {
+    line-height: 1.8;
+}
+
+/* =========================================================
+   SECTION COMMON STYLES
+========================================================= */
+
+.imagerie-page .imagerie-section-label {
+    display: inline-block;
+    color: var(--im-secondary);
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.imagerie-page .imagerie-section-heading {
+    max-width: 760px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.imagerie-page .imagerie-section-heading h2 {
+    color: var(--im-primary);
+    font-size: 35px;
+    line-height: 1.3;
+    font-weight: 900;
+    margin-bottom: 17px;
+}
+
+.imagerie-page .imagerie-section-heading p {
+    color: var(--im-text);
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+
+.imagerie-page .imagerie-hero {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg,
+            rgba(4, 34, 58, 0.96) 0%,
+            rgba(7, 59, 103, 0.87) 48%,
+            rgba(7, 59, 103, 0.42) 100%),
+        url("../images/Ultrasound.png") center center / cover no-repeat;
+    overflow: hidden;
+}
+
+.imagerie-page .imagerie-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(7, 126, 139, 0.12),
+        transparent 60%
+    );
+    pointer-events: none;
+}
+
+.imagerie-page .imagerie-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    padding: 105px 0 90px;
+}
+
+.imagerie-page .imagerie-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #a9f2ed;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.imagerie-page .imagerie-eyebrow i {
+    font-size: 20px;
+}
+
+.imagerie-page .imagerie-hero h1 {
+    color: #ffffff;
+    font-size: 58px;
+    font-weight: 900;
+    line-height: 1.12;
+    margin: 0 0 22px;
+    max-width: 720px;
+}
+
+.imagerie-page .imagerie-hero-content > p {
+    color: rgba(255, 255, 255, 0.91);
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 650px;
+    margin-bottom: 32px;
+}
+
+.imagerie-page .imagerie-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 45px;
+}
+
+.imagerie-page .imagerie-primary-link,
+.imagerie-page .imagerie-secondary-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 50px;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 800;
+    transition: all 0.3s ease;
+}
+
+.imagerie-page .imagerie-primary-link {
+    background: #16aaa6;
+    color: #ffffff;
+}
+
+.imagerie-page .imagerie-primary-link:hover {
+    background: #ffffff;
+    color: var(--im-primary);
+    transform: translateY(-3px);
+}
+
+.imagerie-page .imagerie-secondary-link {
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.imagerie-page .imagerie-secondary-link:hover {
+    background: #ffffff;
+    color: var(--im-primary);
+}
+
+.imagerie-page .imagerie-hero-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.imagerie-page .imagerie-hero-trust div {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.imagerie-page .imagerie-hero-trust i {
+    color: #65ded5;
+    font-size: 19px;
+}
+
+/* =========================================================
+   INTRODUCTION
+========================================================= */
+
+.imagerie-page .imagerie-intro-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.imagerie-page .imagerie-intro-image {
+    position: relative;
+    padding: 0 20px 20px 0;
+}
+
+.imagerie-page .imagerie-intro-image::before {
+    content: "";
+    position: absolute;
+    width: 75%;
+    height: 75%;
+    right: 0;
+    bottom: 0;
+    background: #d9f2f0;
+    border-radius: 10px;
+}
+
+.imagerie-page .imagerie-intro-image img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    box-shadow: var(--im-shadow);
+}
+
+.imagerie-page .imagerie-image-caption {
+    position: absolute;
+    z-index: 2;
+    left: 20px;
+    bottom: 38px;
+    max-width: 310px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    background: #ffffff;
+    color: var(--im-primary);
+    border-radius: 7px;
+    box-shadow: var(--im-shadow);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.imagerie-page .imagerie-image-caption i {
+    color: var(--im-secondary);
+    font-size: 25px;
+}
+
+.imagerie-page .imagerie-intro-content {
+    padding-left: 35px;
+}
+
+.imagerie-page .imagerie-intro-content h2 {
+    color: var(--im-primary);
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+.imagerie-page .imagerie-intro-content p {
+    color: var(--im-text);
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+.imagerie-page .imagerie-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--im-secondary);
+    font-weight: 800;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.imagerie-page .imagerie-text-link:hover {
+    color: var(--im-primary);
+}
+
+/* =========================================================
+   EXAMINATION CARDS
+========================================================= */
+
+.imagerie-page .imagerie-exams-section {
+    padding: 100px 0;
+    background: var(--im-light);
+}
+
+.imagerie-page .imagerie-exam-card {
+    height: calc(100% - 30px);
+    margin-bottom: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--im-border);
+    box-shadow: 0 7px 24px rgba(7, 59, 103, 0.045);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.imagerie-page .imagerie-exam-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--im-shadow);
+}
+
+.imagerie-page .imagerie-exam-image {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+    background: #dcebee;
+}
+
+.imagerie-page .imagerie-exam-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.imagerie-page .imagerie-exam-card:hover .imagerie-exam-image img {
+    transform: scale(1.06);
+}
+
+.imagerie-page .imagerie-exam-number {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #ffffff;
+    color: var(--im-primary);
+    font-size: 13px;
+    font-weight: 900;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.imagerie-page .imagerie-exam-content {
+    padding: 25px 24px 27px;
+}
+
+.imagerie-page .imagerie-exam-category {
+    display: inline-block;
+    color: var(--im-secondary);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 11px;
+}
+
+.imagerie-page .imagerie-exam-content h3 {
+    color: var(--im-primary);
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1.35;
+    margin-bottom: 13px;
+}
+
+.imagerie-page .imagerie-exam-content p {
+    color: var(--im-text);
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 95px;
+    margin-bottom: 18px;
+}
+
+.imagerie-page .imagerie-exam-content a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--im-secondary);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.imagerie-page .imagerie-exam-content a:hover {
+    color: var(--im-primary);
+}
+
+.imagerie-page .imagerie-exams-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 22px;
+    padding: 22px 25px;
+    background: #e7f5f5;
+    border-left: 4px solid var(--im-secondary);
+    border-radius: 5px;
+}
+
+.imagerie-page .imagerie-exams-note i {
+    color: var(--im-secondary);
+    font-size: 22px;
+    margin-top: 4px;
+}
+
+.imagerie-page .imagerie-exams-note p {
+    color: #405b68;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* =========================================================
+   BENEFITS SECTION
+========================================================= */
+
+.imagerie-page .imagerie-benefits-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.imagerie-page .imagerie-benefits-content {
+    padding-right: 35px;
+}
+
+.imagerie-page .imagerie-benefits-content h2 {
+    color: var(--im-primary);
+    font-size: 36px;
+    line-height: 1.3;
+    font-weight: 900;
+    margin-bottom: 18px;
+}
+
+.imagerie-page .imagerie-benefits-content > p {
+    color: var(--im-text);
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.imagerie-page .imagerie-benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.imagerie-page .imagerie-benefit-icon {
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f5f3;
+    color: var(--im-secondary);
+    border-radius: 10px;
+    font-size: 22px;
+}
+
+.imagerie-page .imagerie-benefit-item h3 {
+    color: var(--im-primary);
+    font-size: 17px;
+    font-weight: 900;
+    margin: 2px 0 7px;
+}
+
+.imagerie-page .imagerie-benefit-item p {
+    color: var(--im-text);
+    font-size: 13px;
+    margin: 0;
+}
+
+.imagerie-page .imagerie-benefits-image {
+    position: relative;
+    padding: 20px 0 0 20px;
+}
+
+.imagerie-page .imagerie-benefits-image::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 70%;
+    height: 70%;
+    background: #d9f2f0;
+    border-radius: 10px;
+}
+
+.imagerie-page .imagerie-benefits-image img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: var(--im-shadow);
+}
+
+.imagerie-page .imagerie-benefits-badge {
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    bottom: 45px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px 22px;
+    background: var(--im-primary);
+    color: #ffffff;
+    border-radius: 0 8px 8px 0;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.imagerie-page .imagerie-benefits-badge i {
+    color: #75e3da;
+    font-size: 24px;
+}
+
+/* =========================================================
+   PREPARATION SECTION
+========================================================= */
+
+.imagerie-page .imagerie-preparation-section {
+    padding: 95px 0;
+    background: var(--im-light);
+}
+
+.imagerie-page .imagerie-preparation-card {
+    height: calc(100% - 25px);
+    margin-bottom: 25px;
+    padding: 35px 27px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid var(--im-border);
+    border-radius: 9px;
+    transition: all 0.3s ease;
+}
+
+.imagerie-page .imagerie-preparation-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--im-shadow);
+}
+
+.imagerie-page .imagerie-preparation-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    border-radius: 50%;
+    background: #e2f5f2;
+    color: var(--im-secondary);
+    font-size: 27px;
+}
+
+.imagerie-page .imagerie-preparation-card h3 {
+    color: var(--im-primary);
+    font-size: 19px;
+    font-weight: 900;
+    margin-bottom: 13px;
+}
+
+.imagerie-page .imagerie-preparation-card p {
+    color: var(--im-text);
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   TEAM SECTION
+========================================================= */
+
+.imagerie-page .imagerie-team-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.imagerie-page .imagerie-team-card {
+    height: calc(100% - 30px);
+    margin-bottom: 30px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--im-border);
+    border-radius: 9px;
+    box-shadow: 0 7px 25px rgba(7, 59, 103, 0.05);
+    transition: all 0.3s ease;
+}
+
+.imagerie-page .imagerie-team-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--im-shadow);
+}
+
+.imagerie-page .imagerie-team-image {
+    height: 290px;
+    overflow: hidden;
+    background: #e7f1f3;
+}
+
+.imagerie-page .imagerie-team-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.4s ease;
+}
+
+.imagerie-page .imagerie-team-card:hover .imagerie-team-image img {
+    transform: scale(1.05);
+}
+
+.imagerie-page .imagerie-team-content {
+    padding: 25px;
+}
+
+.imagerie-page .imagerie-team-content span {
+    color: var(--im-secondary);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1.4px;
+}
+
+.imagerie-page .imagerie-team-content h3 {
+    color: var(--im-primary);
+    font-size: 19px;
+    font-weight: 900;
+    margin: 10px 0;
+}
+
+.imagerie-page .imagerie-team-content p {
+    color: var(--im-text);
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.imagerie-page .imagerie-team-note {
+    text-align: center;
+    color: var(--im-text);
+    font-size: 12px;
+    margin: 10px 0 0;
+}
+
+/* =========================================================
+   FAQ SECTION
+========================================================= */
+
+.imagerie-page .imagerie-faq-section {
+    padding: 100px 0;
+    background: #f4f9fb;
+}
+
+.imagerie-page .imagerie-faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.imagerie-page .imagerie-faq-item {
+    margin-bottom: 13px;
+    background: #ffffff;
+    border: 1px solid var(--im-border);
+    border-radius: 7px;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.imagerie-page .imagerie-faq-item.active {
+    border-color: rgba(8, 126, 139, 0.4);
+    box-shadow: 0 7px 20px rgba(7, 59, 103, 0.06);
+}
+
+.imagerie-page .imagerie-faq-question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 21px 24px;
+    border: 0;
+    background: #ffffff;
+    color: var(--im-primary);
+    text-align: left;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    outline: none;
+}
+
+.imagerie-page .imagerie-faq-question:hover {
+    color: var(--im-secondary);
+}
+
+.imagerie-page .imagerie-faq-question i {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e6f5f3;
+    color: var(--im-secondary);
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.imagerie-page .imagerie-faq-item.active .imagerie-faq-question i {
+    background: var(--im-secondary);
+    color: #ffffff;
+    transform: rotate(45deg);
+}
+
+.imagerie-page .imagerie-faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+}
+
+.imagerie-page .imagerie-faq-answer p {
+    padding: 0 24px 22px;
+    margin: 0;
+    color: var(--im-text);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.imagerie-page .imagerie-faq-contact {
+    max-width: 900px;
+    margin: 35px auto 0;
+    padding: 25px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: var(--im-primary);
+    border-radius: 8px;
+}
+
+.imagerie-page .imagerie-faq-contact h3 {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: 900;
+    margin-bottom: 6px;
+}
+
+.imagerie-page .imagerie-faq-contact p {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    margin: 0;
+}
+
+.imagerie-page .imagerie-faq-contact a {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px;
+    border-radius: 5px;
+    background: #16aaa6;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    transition: all 0.3s ease;
+}
+
+.imagerie-page .imagerie-faq-contact a:hover {
+    background: #ffffff;
+    color: var(--im-primary);
+}
+
+/* =========================================================
+   APPOINTMENT SECTION
+========================================================= */
+
+.imagerie-page .imagerie-appointment-section {
+    padding: 100px 0;
+    background: #ffffff;
+}
+
+.imagerie-page .imagerie-appointment-info {
+    height: 100%;
+    overflow: hidden;
+    background: var(--im-primary);
+    border-radius: 9px;
+}
+
+.imagerie-page .imagerie-appointment-info > img {
+    display: block;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.imagerie-page .imagerie-appointment-info-content {
+    padding: 30px;
+}
+
+.imagerie-page .imagerie-appointment-info-content > span {
+    color: #83e3dc;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+}
+
+.imagerie-page .imagerie-appointment-info-content h3 {
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 900;
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.imagerie-page .imagerie-appointment-info-content > p {
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.imagerie-page .imagerie-contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.imagerie-page .imagerie-contact-detail i {
+    width: 22px;
+    color: #83e3dc;
+    font-size: 18px;
+}
+
+.imagerie-page .imagerie-contact-detail a {
+    color: #ffffff;
+}
+
+.imagerie-page .imagerie-contact-detail a:hover {
+    color: #83e3dc;
+}
+
+.imagerie-page .imagerie-appointment-form-box {
+    height: 100%;
+    padding: 35px;
+    background: #f7fafb;
+    border: 1px solid var(--im-border);
+    border-radius: 9px;
+}
+
+.imagerie-page .imagerie-appointment-form-box h3 {
+    color: var(--im-primary);
+    font-size: 25px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.imagerie-page .imagerie-appointment-form-box > p {
+    color: var(--im-text);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.imagerie-page .imagerie-appointment-form-box .form-group {
+    margin-bottom: 20px;
+}
+
+.imagerie-page .imagerie-appointment-form-box label {
+    display: block;
+    color: var(--im-dark);
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.imagerie-page .imagerie-appointment-form-box .form-control {
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid #dce7ec;
+    border-radius: 5px;
+    background: #ffffff;
+    color: var(--im-dark);
+    font-family: inherit;
+    font-size: 13px;
+    box-shadow: none;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.imagerie-page .imagerie-appointment-form-box .form-control:focus {
+    border-color: var(--im-secondary);
+    box-shadow: 0 0 0 3px rgba(8, 126, 139, 0.09);
+    outline: none;
+}
+
+.imagerie-page .imagerie-appointment-form-box textarea.form-control {
+    min-height: 115px;
+    resize: vertical;
+    padding-top: 12px;
+}
+
+.imagerie-page .imagerie-appointment-form-box select.form-control {
+    cursor: pointer;
+}
+
+.imagerie-page .imagerie-submit-btn {
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 20px;
+    border: 0;
+    border-radius: 5px;
+    background: #087e8b;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 900;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.imagerie-page .imagerie-submit-btn:hover {
+    background: var(--im-primary);
+    transform: translateY(-2px);
+}
+
+.imagerie-page .imagerie-submit-btn i {
+    margin-right: 8px;
+    font-size: 17px;
+}
+
+.imagerie-page .imagerie-form-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin: 18px 0 0 !important;
+    color: #73838d !important;
+    font-size: 11px !important;
+    line-height: 1.6;
+}
+
+.imagerie-page .imagerie-form-note i {
+    color: var(--im-secondary);
+    margin-top: 3px;
+}
+
+/* =========================================================
+   FINAL CALL TO ACTION
+========================================================= */
+
+.imagerie-page .imagerie-final-cta {
+    position: relative;
+    padding: 85px 0;
+    overflow: hidden;
+    background:
+        linear-gradient(110deg,
+            rgba(5, 42, 72, 0.96),
+            rgba(8, 126, 139, 0.88)),
+        url("../images/imagerie-medicale.jpg") center / cover no-repeat;
+}
+
+.imagerie-page .imagerie-final-cta-content {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.imagerie-page .imagerie-final-cta-content > span {
+    color: #a8eee8;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.imagerie-page .imagerie-final-cta-content h2 {
+    color: #ffffff;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.3;
+    margin: 17px 0;
+}
+
+.imagerie-page .imagerie-final-cta-content p {
+    color: rgba(255, 255, 255, 0.87);
+    font-size: 15px;
+    margin-bottom: 27px;
+}
+
+.imagerie-page .imagerie-final-cta-content a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 25px;
+    background: #ffffff;
+    color: var(--im-primary);
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 900;
+    transition: all 0.3s ease;
+}
+
+.imagerie-page .imagerie-final-cta-content a:hover {
+    background: #16aaa6;
+    color: #ffffff;
+}
+
+/* =========================================================
+   TABLETS
+========================================================= */
+
+@media (max-width: 991px) {
+
+    .imagerie-page .imagerie-hero {
+        min-height: 540px;
+        background-position: center;
+    }
+
+    .imagerie-page .imagerie-hero h1 {
+        font-size: 46px;
+    }
+
+    .imagerie-page .imagerie-intro-section,
+    .imagerie-page .imagerie-exams-section,
+    .imagerie-page .imagerie-benefits-section,
+    .imagerie-page .imagerie-team-section,
+    .imagerie-page .imagerie-faq-section,
+    .imagerie-page .imagerie-appointment-section {
+        padding: 75px 0;
+    }
+
+    .imagerie-page .imagerie-intro-content {
+        padding: 35px 0 0;
+    }
+
+    .imagerie-page .imagerie-benefits-content {
+        padding: 0 0 35px;
+    }
+
+    .imagerie-page .imagerie-exam-image {
+        height: 210px;
+    }
+
+    .imagerie-page .imagerie-exam-content p {
+        min-height: 0;
+    }
+
+    .imagerie-page .imagerie-benefits-image img {
+        height: 420px;
+    }
+
+    .imagerie-page .imagerie-appointment-info {
+        margin-bottom: 25px;
+    }
+
+    .imagerie-page .imagerie-appointment-info > img {
+        height: 300px;
+    }
+}
+
+/* =========================================================
+   MOBILE PHONES
+========================================================= */
+
+@media (max-width: 767px) {
+
+    .imagerie-page .imagerie-hero {
+        min-height: 570px;
+        background-position: 58% center;
+    }
+
+    .imagerie-page .imagerie-hero-content {
+        padding: 80px 0 65px;
+    }
+
+    .imagerie-page .imagerie-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.2px;
+    }
+
+    .imagerie-page .imagerie-hero h1 {
+        font-size: 37px;
+        line-height: 1.2;
+    }
+
+    .imagerie-page .imagerie-hero-content > p {
+        font-size: 14px;
+    }
+
+    .imagerie-page .imagerie-hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 11px;
+    }
+
+    .imagerie-page .imagerie-primary-link,
+    .imagerie-page .imagerie-secondary-link {
+        width: 100%;
+        max-width: 290px;
+    }
+
+    .imagerie-page .imagerie-hero-trust {
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .imagerie-page .imagerie-section-heading {
+        margin-bottom: 35px;
+    }
+
+    .imagerie-page .imagerie-section-heading h2 {
+        font-size: 28px;
+    }
+
+    .imagerie-page .imagerie-section-heading p {
+        font-size: 13px;
+    }
+
+    .imagerie-page .imagerie-intro-section,
+    .imagerie-page .imagerie-exams-section,
+    .imagerie-page .imagerie-benefits-section,
+    .imagerie-page .imagerie-preparation-section,
+    .imagerie-page .imagerie-team-section,
+    .imagerie-page .imagerie-faq-section,
+    .imagerie-page .imagerie-appointment-section {
+        padding: 65px 0;
+    }
+
+    .imagerie-page .imagerie-intro-image img {
+        height: 310px;
+    }
+
+    .imagerie-page .imagerie-image-caption {
+        left: 10px;
+        bottom: 28px;
+        max-width: 260px;
+        padding: 12px;
+        font-size: 11px;
+    }
+
+    .imagerie-page .imagerie-intro-content {
+        padding: 35px 0 0;
+    }
+
+    .imagerie-page .imagerie-intro-content h2,
+    .imagerie-page .imagerie-benefits-content h2 {
+        font-size: 28px;
+    }
+
+    .imagerie-page .imagerie-intro-content p,
+    .imagerie-page .imagerie-benefits-content > p {
+        font-size: 13px;
+    }
+
+    .imagerie-page .imagerie-exam-card {
+        margin-bottom: 22px;
+    }
+
+    .imagerie-page .imagerie-exam-image {
+        height: 235px;
+    }
+
+    .imagerie-page .imagerie-exam-content {
+        padding: 22px;
+    }
+
+    .imagerie-page .imagerie-exam-content h3 {
+        font-size: 19px;
+    }
+
+    .imagerie-page .imagerie-exam-content p {
+        font-size: 13px;
+    }
+
+    .imagerie-page .imagerie-exams-note {
+        padding: 17px;
+    }
+
+    .imagerie-page .imagerie-benefits-content {
+        padding: 0 0 30px;
+    }
+
+    .imagerie-page .imagerie-benefits-image img {
+        height: 330px;
+    }
+
+    .imagerie-page .imagerie-benefits-badge {
+        bottom: 25px;
+        padding: 13px 15px;
+        font-size: 11px;
+    }
+
+    .imagerie-page .imagerie-preparation-card {
+        padding: 28px 22px;
+    }
+
+    .imagerie-page .imagerie-team-image {
+        height: 270px;
+    }
+
+    .imagerie-page .imagerie-faq-question {
+        padding: 17px;
+        font-size: 13px;
+    }
+
+    .imagerie-page .imagerie-faq-answer p {
+        padding: 0 17px 18px;
+        font-size: 13px;
+    }
+
+    .imagerie-page .imagerie-faq-contact {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px;
+    }
+
+    .imagerie-page .imagerie-faq-contact h3 {
+        font-size: 17px;
+    }
+
+    .imagerie-page .imagerie-appointment-info > img {
+        height: 240px;
+    }
+
+    .imagerie-page .imagerie-appointment-info-content {
+        padding: 23px;
+    }
+
+    .imagerie-page .imagerie-appointment-info-content h3 {
+        font-size: 23px;
+    }
+
+    .imagerie-page .imagerie-appointment-form-box {
+        padding: 23px 18px;
+    }
+
+    .imagerie-page .imagerie-appointment-form-box h3 {
+        font-size: 22px;
+    }
+
+    .imagerie-page .imagerie-final-cta {
+        padding: 65px 0;
+    }
+
+    .imagerie-page .imagerie-final-cta-content h2 {
+        font-size: 28px;
+    }
+
+    .imagerie-page .imagerie-final-cta-content p {
+        font-size: 13px;
+    }
+}
+
+/* =========================================================
+   SMALL MOBILE PHONES
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .imagerie-page .imagerie-hero h1 {
+        font-size: 32px;
+    }
+
+    .imagerie-page .imagerie-hero {
+        min-height: 540px;
+    }
+
+    .imagerie-page .imagerie-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .imagerie-page .imagerie-exam-image {
+        height: 210px;
+    }
+
+    .imagerie-page .imagerie-intro-image img {
+        height: 270px;
+    }
+
+    .imagerie-page .imagerie-benefits-image img {
+        height: 280px;
+    }
+
+    .imagerie-page .imagerie-faq-question {
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    .imagerie-page .imagerie-submit-btn {
+        font-size: 12px;
+        padding: 13px 10px;
+    }
+}
+
+/* =========================================================
+   ACCESSIBILITY / REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .imagerie-page *,
+    .imagerie-page *::before,
+    .imagerie-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
+/* =========================================================
+   HERO EXTENDS BEHIND THE NAVBAR
+========================================================= */
+
+.imagerie-page .header_section {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+}
+
+.imagerie-page .imagerie-hero {
+    margin-top: 0;
+    padding-top: 90px;
+    min-height: 680px;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .imagerie-page .imagerie-hero {
+        min-height: 620px;
+        padding-top: 100px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .imagerie-page .imagerie-hero {
+        min-height: 650px;
+        padding-top: 110px;
+        background-position: center center;
+    }
+}
+
+

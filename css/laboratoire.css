@@ -1,0 +1,1112 @@
+
+/* ==========================================================
+   CENTRE MÉDICAL LA MISÉRICORDE
+   LABORATOIRE D'ANALYSES MÉDICALES
+   File: css/laboratoire.css
+
+   Styles isolés : laboratoire-page
+   Ne modifie pas les styles globaux du site.
+========================================================== */
+
+.laboratoire-page {
+    --lab-navy: #073b67;
+    --lab-blue: #126a9c;
+    --lab-teal: #159b9b;
+    --lab-light: #eaf5f8;
+    --lab-pale: #f5fafc;
+    --lab-text: #536779;
+    --lab-heading: #15354d;
+    --lab-white: #ffffff;
+    --lab-border: #e2edf2;
+    --lab-shadow: 0 12px 35px rgba(7, 59, 103, 0.08);
+    color: var(--lab-text);
+}
+
+/* ==========================================================
+   HERO SECTION
+========================================================== */
+
+/* Navbar overlays the hero */
+.laboratoire-page .header_section {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: transparent;
+}
+
+/* Hero background extends behind navbar */
+.laboratoire-page .lab-hero {
+    position: relative;
+    min-height: 700px;
+    padding: 160px 0 100px;
+    margin-top: 0;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 85% 20%,
+            rgba(21, 155, 155, 0.20),
+            transparent 30%),
+        linear-gradient(115deg,
+            rgba(6, 47, 85, 0.88) 0%,
+            rgba(7, 82, 124, 0.78) 58%,
+            rgba(18, 140, 155, 0.55) 100%),
+        url("../images/lab.png") center center / cover no-repeat;
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+    .laboratoire-page .lab-hero {
+        min-height: 650px;
+        padding: 140px 0 75px;
+        background-position: center center;
+    }
+}
+
+.laboratoire-page .lab-hero::before {
+    content: "";
+    position: absolute;
+    width: 430px;
+    height: 430px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    right: -100px;
+    top: 45px;
+}
+
+.laboratoire-page .lab-hero::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    right: -25px;
+    top: 120px;
+}
+
+.laboratoire-page .lab-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+}
+
+.laboratoire-page .lab-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 17px;
+    margin-bottom: 24px;
+    color: #b9f4ed;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.laboratoire-page .lab-hero h1 {
+    max-width: 720px;
+    margin-bottom: 23px;
+    color: var(--lab-white);
+    font-size: 51px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.laboratoire-page .lab-hero h1 span {
+    display: block;
+    color: #70e0d3;
+}
+
+.laboratoire-page .lab-hero p {
+    max-width: 650px;
+    margin-bottom: 32px;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.laboratoire-page .lab-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.laboratoire-page .lab-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    min-height: 51px;
+    padding: 13px 23px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.laboratoire-page .lab-btn-primary {
+    color: var(--lab-navy);
+    background: #ffffff;
+    border: 1px solid #ffffff;
+}
+
+.laboratoire-page .lab-btn-primary:hover {
+    color: #ffffff;
+    background: var(--lab-teal);
+    border-color: var(--lab-teal);
+    transform: translateY(-3px);
+}
+
+.laboratoire-page .lab-btn-outline {
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    background: transparent;
+}
+
+.laboratoire-page .lab-btn-outline:hover {
+    color: var(--lab-navy);
+    background: #ffffff;
+    border-color: #ffffff;
+}
+
+/* ==========================================================
+   SECTION INTRODUCTION
+========================================================== */
+
+.laboratoire-page .lab-intro-section {
+    padding: 90px 0;
+    background: #ffffff;
+}
+
+.laboratoire-page .lab-section-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: var(--lab-teal);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.laboratoire-page .lab-intro-section h2,
+.laboratoire-page .lab-preparation-section h2 {
+    margin-bottom: 22px;
+    color: var(--lab-heading);
+    font-size: 35px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.laboratoire-page .lab-intro-section p,
+.laboratoire-page .lab-preparation-section > .container p {
+    margin-bottom: 17px;
+    color: var(--lab-text);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.laboratoire-page .lab-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 12px;
+    color: var(--lab-blue);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.laboratoire-page .lab-text-link:hover {
+    color: var(--lab-teal);
+}
+
+.laboratoire-page .lab-info-card {
+    padding: 35px;
+    border: 1px solid var(--lab-border);
+    border-radius: 12px;
+    background: var(--lab-pale);
+    box-shadow: var(--lab-shadow);
+}
+
+.laboratoire-page .lab-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 22px;
+    color: #ffffff;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--lab-blue), var(--lab-teal));
+    font-size: 26px;
+}
+
+.laboratoire-page .lab-info-card h3 {
+    margin-bottom: 13px;
+    color: var(--lab-heading);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.laboratoire-page .lab-info-card p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.laboratoire-page .lab-info-divider {
+    height: 1px;
+    margin: 23px 0;
+    background: var(--lab-border);
+}
+
+.laboratoire-page .lab-info-line {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 13px;
+    color: var(--lab-heading);
+    font-size: 14px;
+}
+
+.laboratoire-page .lab-info-line i {
+    margin-top: 3px;
+    color: var(--lab-teal);
+}
+
+/* ==========================================================
+   COMMON LABORATORY TESTS
+========================================================== */
+
+.laboratoire-page .lab-tests-section {
+    padding: 90px 0;
+    background: #f4f9fb;
+}
+
+.laboratoire-page .lab-section-heading {
+    max-width: 750px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.laboratoire-page .lab-section-heading h2 {
+    margin-bottom: 15px;
+    color: var(--lab-heading);
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.laboratoire-page .lab-section-heading p {
+    margin: 0;
+    color: var(--lab-text);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.laboratoire-page .lab-test-card {
+    height: calc(100% - 25px);
+    margin-bottom: 25px;
+    padding: 30px 27px;
+    border: 1px solid var(--lab-border);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(7, 59, 103, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.laboratoire-page .lab-test-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--lab-shadow);
+}
+
+.laboratoire-page .lab-test-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 21px;
+    color: var(--lab-teal);
+    border-radius: 10px;
+    background: #e9f7f6;
+    font-size: 23px;
+}
+
+.laboratoire-page .lab-test-card h3 {
+    min-height: 30px;
+    margin-bottom: 18px;
+    color: var(--lab-heading);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.laboratoire-page .lab-test-card ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.laboratoire-page .lab-test-card li {
+    position: relative;
+    padding: 9px 0 9px 22px;
+    border-bottom: 1px solid #edf2f5;
+    color: var(--lab-text);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.laboratoire-page .lab-test-card li:last-child {
+    border-bottom: none;
+}
+
+.laboratoire-page .lab-test-card li::before {
+    content: "\f00c";
+    position: absolute;
+    left: 0;
+    top: 11px;
+    color: var(--lab-teal);
+    font-family: "Font Awesome 6 Free";
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.laboratoire-page .lab-test-highlight {
+    height: calc(100% - 25px);
+    margin-bottom: 25px;
+    padding: 32px 28px;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #008080, #20B2AA);
+    color: #ffffff;
+    box-shadow: 0 12px 30px rgba(7, 59, 103, 0.15);
+}
+
+.laboratoire-page .lab-highlight-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 23px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.laboratoire-page .lab-test-highlight h3 {
+    margin-bottom: 16px;
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.laboratoire-page .lab-test-highlight p {
+    margin-bottom: 23px;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.laboratoire-page .lab-test-highlight a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #8af0df;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.laboratoire-page .lab-test-highlight a:hover {
+    color: #ffffff;
+}
+
+.laboratoire-page .lab-disclaimer {
+    padding: 18px 22px;
+    margin: 15px 0 0;
+    border-left: 4px solid var(--lab-teal);
+    border-radius: 5px;
+    background: #e8f4f7;
+    color: #496579;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.laboratoire-page .lab-disclaimer i {
+    margin-right: 7px;
+    color: var(--lab-blue);
+}
+
+/* ==========================================================
+   PREPARATION SECTION
+========================================================== */
+
+.laboratoire-page .lab-preparation-section {
+    padding: 90px 0;
+    background: #ffffff;
+}
+
+.laboratoire-page .lab-preparation-list {
+    padding: 30px;
+    border: 1px solid var(--lab-border);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: var(--lab-shadow);
+}
+
+.laboratoire-page .lab-preparation-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--lab-border);
+}
+
+.laboratoire-page .lab-preparation-item:first-child {
+    padding-top: 0;
+}
+
+.laboratoire-page .lab-preparation-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.laboratoire-page .lab-preparation-item > span {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 9px;
+    color: var(--lab-teal);
+    background: #eaf7f6;
+    font-size: 19px;
+}
+
+.laboratoire-page .lab-preparation-item h4 {
+    margin-bottom: 6px;
+    color: var(--lab-heading);
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.laboratoire-page .lab-preparation-item p {
+    margin: 0;
+    color: var(--lab-text);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* ==========================================================
+   FAQ SECTION
+========================================================== */
+
+.laboratoire-page .lab-faq-section {
+    padding: 90px 0;
+    background: #f4f9fb;
+}
+
+.laboratoire-page .lab-faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.laboratoire-page .lab-faq-item {
+    margin-bottom: 13px;
+    overflow: hidden;
+    border: 1px solid var(--lab-border);
+    border-radius: 8px;
+    background: #ffffff;
+    transition: box-shadow 0.3s ease;
+}
+
+.laboratoire-page .lab-faq-item.active {
+    border-color: rgba(21, 155, 155, 0.45);
+    box-shadow: 0 7px 20px rgba(7, 59, 103, 0.06);
+}
+
+.laboratoire-page .lab-faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    padding: 21px 24px;
+    border: none;
+    outline: none;
+    background: #ffffff;
+    color: var(--lab-heading);
+    text-align: left;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.laboratoire-page .lab-faq-question:focus-visible {
+    outline: 2px solid var(--lab-teal);
+    outline-offset: -3px;
+}
+
+.laboratoire-page .lab-faq-question i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #eaf7f6;
+    color: var(--lab-teal);
+    font-size: 12px;
+    transition: transform 0.3s ease;
+}
+
+.laboratoire-page .lab-faq-item.active .lab-faq-question i {
+    color: #ffffff;
+    background: var(--lab-teal);
+    transform: rotate(45deg);
+}
+
+.laboratoire-page .lab-faq-answer {
+    display: none;
+    padding: 0 24px 22px;
+}
+
+.laboratoire-page .lab-faq-item.active .lab-faq-answer {
+    display: block;
+}
+
+.laboratoire-page .lab-faq-answer p {
+    padding-top: 15px;
+    margin: 0;
+    border-top: 1px solid var(--lab-border);
+    color: var(--lab-text);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* ==========================================================
+   APPOINTMENT SECTION
+========================================================== */
+
+.laboratoire-page .lab-appointment-section {
+    padding: 90px 0;
+    background: #ffffff;
+}
+
+.laboratoire-page .lab-appointment-info {
+    padding: 25px 20px 25px 0;
+}
+
+.laboratoire-page .lab-appointment-info h2 {
+    margin-bottom: 20px;
+    color: var(--lab-heading);
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.laboratoire-page .lab-appointment-info > p {
+    margin-bottom: 32px;
+    color: var(--lab-text);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.laboratoire-page .lab-contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.laboratoire-page .lab-contact-detail > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 43px;
+    height: 43px;
+    border-radius: 8px;
+    background: #eaf7f6;
+    color: var(--lab-teal);
+    font-size: 17px;
+}
+
+.laboratoire-page .lab-contact-detail div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.laboratoire-page .lab-contact-detail strong {
+    color: var(--lab-heading);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.laboratoire-page .lab-contact-detail span {
+    color: var(--lab-text);
+    font-size: 14px;
+}
+
+.laboratoire-page .lab-appointment-form {
+    padding: 38px;
+    border: 1px solid var(--lab-border);
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: var(--lab-shadow);
+}
+
+.laboratoire-page .lab-appointment-form h3 {
+    margin-bottom: 8px;
+    color: var(--lab-heading);
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.laboratoire-page .lab-appointment-form > p {
+    margin-bottom: 27px;
+    color: var(--lab-text);
+    font-size: 14px;
+}
+
+.laboratoire-page .lab-form-group {
+    margin-bottom: 20px;
+}
+
+.laboratoire-page .lab-form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--lab-heading);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.laboratoire-page .lab-form-group input,
+.laboratoire-page .lab-form-group select,
+.laboratoire-page .lab-form-group textarea {
+    display: block;
+    width: 100%;
+    min-height: 49px;
+    padding: 12px 14px;
+    border: 1px solid #dce7ed;
+    border-radius: 5px;
+    outline: none;
+    background: #fafdfe;
+    color: var(--lab-heading);
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.laboratoire-page .lab-form-group textarea {
+    min-height: 115px;
+    resize: vertical;
+}
+
+.laboratoire-page .lab-form-group input:focus,
+.laboratoire-page .lab-form-group select:focus,
+.laboratoire-page .lab-form-group textarea:focus {
+    border-color: var(--lab-teal);
+    box-shadow: 0 0 0 3px rgba(21, 155, 155, 0.10);
+}
+
+.laboratoire-page .lab-form-group input::placeholder,
+.laboratoire-page .lab-form-group textarea::placeholder {
+    color: #9aabb7;
+}
+
+.laboratoire-page .lab-submit-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 53px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(110deg, #087b85, #159b9b);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.laboratoire-page .lab-submit-btn:hover {
+    background: var(--lab-navy);
+    transform: translateY(-2px);
+}
+
+.laboratoire-page .lab-submit-btn i {
+    font-size: 19px;
+}
+
+.laboratoire-page .lab-form-note {
+    display: block;
+    margin-top: 13px;
+    color: #7b8d99;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* ==========================================================
+   FINAL CALL TO ACTION
+========================================================== */
+
+.laboratoire-page .lab-final-cta {
+    padding: 55px 0;
+    background: linear-gradient(110deg, #073b67, #128b96);
+}
+
+.laboratoire-page .lab-final-cta-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.laboratoire-page .lab-final-cta-content > div > span {
+    display: block;
+    margin-bottom: 10px;
+    color: #8ce5dc;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.laboratoire-page .lab-final-cta h2 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.laboratoire-page .lab-final-cta p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 14px;
+}
+
+.laboratoire-page .lab-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    gap: 10px;
+    min-height: 50px;
+    padding: 13px 23px;
+    border-radius: 5px;
+    background: #ffffff;
+    color: var(--lab-navy);
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.laboratoire-page .lab-cta-btn:hover {
+    background: #dff8f4;
+    color: var(--lab-navy);
+    transform: translateY(-3px);
+}
+
+/* ==========================================================
+   FOOTER CONTENT
+   Does not override the global footer layout.
+========================================================== */
+
+.laboratoire-page .lab-footer-content {
+    padding: 35px 0;
+    text-align: center;
+}
+
+.laboratoire-page .lab-footer-content h4 {
+    margin-bottom: 12px;
+    color: var(--lab-heading);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.laboratoire-page .lab-footer-content p {
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.laboratoire-page .lab-footer-content a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.laboratoire-page .lab-footer-content a:hover {
+    color: var(--lab-teal);
+}
+
+.laboratoire-page .lab-footer-copy {
+    margin-top: 18px;
+}
+
+/* ==========================================================
+   FLOATING WHATSAPP BUTTON
+========================================================== */
+
+.laboratoire-page .lab-whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #20bd63;
+    color: #ffffff;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.20);
+    font-size: 28px;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.laboratoire-page .lab-whatsapp-float:hover {
+    color: #ffffff;
+    transform: scale(1.08);
+}
+
+/* ==========================================================
+   TABLET RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 991px) {
+
+    .laboratoire-page .lab-hero {
+        min-height: 520px;
+        padding: 100px 0 75px;
+    }
+
+    .laboratoire-page .lab-hero h1 {
+        font-size: 43px;
+    }
+
+    .laboratoire-page .lab-intro-section,
+    .laboratoire-page .lab-tests-section,
+    .laboratoire-page .lab-preparation-section,
+    .laboratoire-page .lab-faq-section,
+    .laboratoire-page .lab-appointment-section {
+        padding: 70px 0;
+    }
+
+    .laboratoire-page .lab-info-card {
+        margin-top: 35px;
+    }
+
+    .laboratoire-page .lab-appointment-info {
+        padding-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .laboratoire-page .lab-test-card {
+        padding: 25px 22px;
+    }
+}
+
+/* ==========================================================
+   MOBILE RESPONSIVENESS
+========================================================== */
+
+@media (max-width: 767px) {
+
+    .laboratoire-page .lab-hero {
+        min-height: 550px;
+        padding: 85px 0 65px;
+        background:
+            radial-gradient(circle at 90% 15%, rgba(21, 155, 155, 0.18), transparent 35%),
+            linear-gradient(145deg, #062f55, #087c91);
+    }
+
+    .laboratoire-page .lab-hero h1 {
+        font-size: 34px;
+        line-height: 1.25;
+    }
+
+    .laboratoire-page .lab-hero p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .laboratoire-page .lab-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .laboratoire-page .lab-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .laboratoire-page .lab-btn {
+        width: 100%;
+    }
+
+    .laboratoire-page .lab-intro-section,
+    .laboratoire-page .lab-tests-section,
+    .laboratoire-page .lab-preparation-section,
+    .laboratoire-page .lab-faq-section,
+    .laboratoire-page .lab-appointment-section {
+        padding: 58px 0;
+    }
+
+    .laboratoire-page .lab-intro-section h2,
+    .laboratoire-page .lab-preparation-section h2,
+    .laboratoire-page .lab-appointment-info h2 {
+        font-size: 28px;
+    }
+
+    .laboratoire-page .lab-section-heading {
+        margin-bottom: 32px;
+    }
+
+    .laboratoire-page .lab-section-heading h2 {
+        font-size: 28px;
+    }
+
+    .laboratoire-page .lab-info-card {
+        padding: 26px 22px;
+    }
+
+    .laboratoire-page .lab-test-card {
+        height: auto;
+        min-height: 0;
+        margin-bottom: 18px;
+        padding: 25px 22px;
+    }
+
+    .laboratoire-page .lab-test-card h3 {
+        min-height: 0;
+    }
+
+    .laboratoire-page .lab-test-highlight {
+        height: auto;
+        min-height: 0;
+        margin-bottom: 18px;
+    }
+
+    .laboratoire-page .lab-preparation-list {
+        padding: 22px;
+        margin-top: 25px;
+    }
+
+    .laboratoire-page .lab-faq-question {
+        padding: 17px 16px;
+        font-size: 13px;
+    }
+
+    .laboratoire-page .lab-faq-answer {
+        padding: 0 16px 18px;
+    }
+
+    .laboratoire-page .lab-faq-answer p {
+        font-size: 13px;
+    }
+
+    .laboratoire-page .lab-appointment-form {
+        padding: 25px 20px;
+    }
+
+    .laboratoire-page .lab-appointment-form h3 {
+        font-size: 22px;
+    }
+
+    .laboratoire-page .lab-final-cta-content {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .laboratoire-page .lab-final-cta h2 {
+        font-size: 23px;
+    }
+
+    .laboratoire-page .lab-cta-btn {
+        width: 100%;
+    }
+
+    .laboratoire-page .lab-whatsapp-float {
+        right: 15px;
+        bottom: 15px;
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+    }
+}
+
+/* ==========================================================
+   SMALL MOBILE
+========================================================== */
+
+@media (max-width: 480px) {
+
+    .laboratoire-page .lab-hero {
+        min-height: 530px;
+        padding-top: 75px;
+    }
+
+    .laboratoire-page .lab-hero h1 {
+        font-size: 29px;
+    }
+
+    .laboratoire-page .lab-hero p {
+        font-size: 13px;
+    }
+
+    .laboratoire-page .lab-section-heading h2 {
+        font-size: 25px;
+    }
+
+    .laboratoire-page .lab-intro-section h2,
+    .laboratoire-page .lab-preparation-section h2,
+    .laboratoire-page .lab-appointment-info h2 {
+        font-size: 25px;
+    }
+
+    .laboratoire-page .lab-test-card {
+        padding: 22px 18px;
+    }
+
+    .laboratoire-page .lab-appointment-form {
+        padding: 22px 16px;
+    }
+
+    .laboratoire-page .lab-preparation-item {
+        gap: 12px;
+    }
+
+    .laboratoire-page .lab-preparation-item > span {
+        width: 42px;
+        height: 42px;
+        font-size: 16px;
+    }
+}
+
+/* ==========================================================
+   ACCESSIBILITY
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .laboratoire-page *,
+    .laboratoire-page *::before,
+    .laboratoire-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+

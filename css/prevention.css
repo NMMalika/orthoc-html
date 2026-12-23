@@ -1,0 +1,327 @@
+/* =====================================
+   PREVENTION PAGE
+   Hero background extends behind navbar
+===================================== */
+
+/* NAVBAR: TRANSPARENT AND OVER THE HERO */
+.header_section {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 9999;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+/* Remove white backgrounds from navbar wrappers */
+.header_section .container,
+.header_section .container-fluid,
+.header_section .custom_nav-container,
+.header_section .navbar {
+    background: transparent !important;
+}
+
+/* =====================================
+   HERO
+===================================== */
+
+.prevention-hero {
+    position: relative;
+    padding: 160px 0 100px;
+    margin-top: 0;
+    min-height: 680px;
+
+    background:
+        linear-gradient(90deg,
+            rgba(8, 40, 55, .88),
+            rgba(8, 40, 55, .45)),
+        url("../images/vaccination.png") center center / cover no-repeat;
+
+    color: #fff;
+    overflow: hidden;
+}
+
+.prevention-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.prevention-hero .eyebrow {
+    display: inline-block;
+    padding: 9px 18px;
+    margin-bottom: 20px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, .15);
+    color: #fff;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.prevention-hero h1 {
+    font-size: 46px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.prevention-hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.prevention-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #178066;
+    color: #fff !important;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.prevention-btn:hover {
+    background: #f39c12;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   GENERAL SECTIONS
+===================================== */
+
+.prevention-section {
+    padding: 80px 0;
+}
+
+.prevention-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.prevention-heading span {
+    color: #178066;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.prevention-heading h2 {
+    color: #183b45;
+    font-size: 34px;
+    font-weight: 900;
+    margin-top: 12px;
+}
+
+.prevention-heading p {
+    max-width: 720px;
+    margin: 15px auto 0;
+    color: #6c757d;
+    line-height: 1.8;
+}
+
+/* =====================================
+   PREVENTION CARDS
+===================================== */
+
+.prevention-card {
+    height: 100%;
+    padding: 32px 25px;
+    margin-bottom: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, .07);
+    transition: .3s ease;
+}
+
+.prevention-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .12);
+}
+
+.prevention-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e5f5ef;
+    color: #178066;
+    font-size: 27px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+
+.prevention-card h4 {
+    color: #183b45;
+    font-weight: 800;
+    margin-bottom: 14px;
+}
+
+.prevention-card p {
+    color: #6c757d;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.prevention-about {
+    background: #f5faf8;
+}
+
+.prevention-about img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.prevention-about-content {
+    padding: 20px 0 20px 30px;
+}
+
+.prevention-about-content h2 {
+    font-size: 34px;
+    font-weight: 900;
+    color: #183b45;
+    margin-bottom: 20px;
+}
+
+.prevention-about-content p {
+    color: #667;
+    line-height: 1.9;
+}
+
+.prevention-check {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.prevention-check li {
+    margin-bottom: 14px;
+    color: #354b50;
+    font-weight: 500;
+}
+
+.prevention-check i {
+    color: #178066;
+    margin-right: 10px;
+}
+
+/* =====================================
+   CALL TO ACTION
+===================================== */
+
+.prevention-cta {
+    padding: 65px 0;
+    background: #178066;
+    color: #fff;
+    text-align: center;
+}
+
+.prevention-cta h2 {
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.prevention-cta p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+}
+
+.prevention-cta .prevention-btn {
+    background: #fff;
+    color: #178066 !important;
+}
+
+.prevention-cta .prevention-btn:hover {
+    background: #f39c12;
+    color: #fff !important;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .prevention-hero {
+        min-height: 620px;
+        padding: 150px 0 85px;
+        background-position: center center;
+    }
+
+    .prevention-hero h1 {
+        font-size: 39px;
+    }
+
+    .prevention-about-content {
+        padding: 25px 0 0;
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 767px) {
+    .prevention-hero {
+        min-height: 650px;
+        padding: 140px 0 75px;
+        background-position: center center;
+    }
+
+    .prevention-hero h1 {
+        font-size: 33px;
+    }
+
+    .prevention-hero p {
+        font-size: 16px;
+    }
+
+    .prevention-heading h2,
+    .prevention-about-content h2,
+    .prevention-cta h2 {
+        font-size: 27px;
+    }
+
+    .prevention-about-content {
+        padding: 30px 0 0;
+    }
+
+    .prevention-about img {
+        height: 300px;
+    }
+}
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 480px) {
+    .prevention-hero {
+        min-height: 600px;
+        padding: 130px 0 65px;
+    }
+
+    .prevention-hero h1 {
+        font-size: 29px;
+    }
+
+    .prevention-hero .eyebrow {
+        font-size: 12px;
+    }
+
+    .prevention-btn {
+        padding: 12px 20px;
+    }
+}
